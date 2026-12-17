@@ -1,4 +1,4 @@
-"""Explain your job to grandma in one sentence (gate: <=200 chars, <=25 words)."""
+"""One sentence that tells Grandma what I do for a living, capped at 200 characters and 25 words."""
 
 import os
 

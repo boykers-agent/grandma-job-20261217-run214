@@ -1,3 +1,5 @@
+"""Explain your job to grandma in one sentence (gate: <=200 chars, <=25 words)."""
+
 import os
 
 ENTRY = "I teach a very fast robot to answer questions politely, Grandma — basically etiquette lessons, but the student lives inside a computer."
